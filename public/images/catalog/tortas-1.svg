@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Tortas">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(200 150)">
+    <ellipse cx="400" cy="590" rx="360" ry="105" fill="#0B1220" fill-opacity="0.22"/>
+
+    <!-- base da torta -->
+    <path d="M120 520c0-160 120-280 280-280h0c160 0 280 120 280 280H120Z" fill="#F59E0B"/>
+    <path d="M160 520c0-140 104-244 240-244h0c136 0 240 104 240 244H160Z" fill="#FDE68A" opacity="0.6"/>
+
+    <!-- recheio limão -->
+    <path d="M190 520c0-120 88-208 210-208h0c122 0 210 88 210 208H190Z" fill="#FEF3C7"/>
+
+    <!-- merengue -->
+    <path d="M240 330c30-60 86-96 160-96 86 0 150 46 176 116 52 4 90 46 90 98 0 62-50 112-112 112H330c-70 0-126-56-126-126 0-34 14-66 36-88Z" fill="#FFFFFF" fill-opacity="0.95"/>
+
+    <!-- rodelas de limão -->
+    <g opacity="0.95">
+      <circle cx="330" cy="410" r="36" fill="#FDE68A"/>
+      <circle cx="330" cy="410" r="26" fill="#FEF3C7"/>
+      <circle cx="500" cy="380" r="40" fill="#FDE68A"/>
+      <circle cx="500" cy="380" r="30" fill="#FEF3C7"/>
+      <circle cx="430" cy="450" r="34" fill="#FDE68A"/>
+      <circle cx="430" cy="450" r="24" fill="#FEF3C7"/>
+    </g>
+  </g>
+</svg>

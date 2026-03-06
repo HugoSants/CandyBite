@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Cupcakes">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(260 140)">
+    <ellipse cx="340" cy="590" rx="320" ry="95" fill="#0B1220" fill-opacity="0.22"/>
+
+    <!-- base -->
+    <path d="M150 520h380l-70-250H220l-70 250Z" fill="#FDE68A"/>
+    <path d="M180 520h320l-60-220H240l-60 220Z" fill="#F97316" opacity="0.28"/>
+
+    <!-- cobertura chocolate -->
+    <path d="M230 300c16-82 84-140 170-140 74 0 138 44 164 110 56 10 96 58 96 116 0 68-54 124-122 124H270c-72 0-130-58-130-130 0-36 14-70 38-94 10 12 30 22 52 14Z" fill="#3B1F16"/>
+    <path d="M250 320c18-70 76-118 146-118 60 0 112 34 136 86" fill="none" stroke="#6B3A2A" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- confeitos -->
+    <g opacity="0.95">
+      <circle cx="330" cy="240" r="8" fill="#FF4D8D"/>
+      <circle cx="370" cy="210" r="7" fill="#34D399"/>
+      <circle cx="420" cy="235" r="8" fill="#FDE68A"/>
+      <circle cx="470" cy="270" r="7" fill="#60A5FA"/>
+      <circle cx="520" cy="240" r="8" fill="#FFFFFF" fill-opacity="0.9"/>
+    </g>
+
+    <!-- brilho -->
+    <circle cx="300" cy="290" r="14" fill="#FFFFFF" fill-opacity="0.14"/>
+  </g>
+</svg>

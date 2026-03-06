@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Bebidas">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(240 160)">
+    <ellipse cx="380" cy="610" rx="420" ry="120" fill="#0B1220" fill-opacity="0.20"/>
+
+    <!-- xícara -->
+    <path d="M220 520c0-120 90-210 210-210h0c120 0 210 90 210 210v60H220v-60Z" fill="#FFFFFF" fill-opacity="0.92"/>
+    <path d="M260 520c0-96 74-170 170-170h0c96 0 170 74 170 170" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- café -->
+    <path d="M270 520c0-86 64-150 150-150h0c86 0 150 64 150 150H270Z" fill="#3B1F16"/>
+
+    <!-- alça -->
+    <path d="M640 400c70 0 110 40 110 96 0 58-44 100-116 100" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- vapor -->
+    <g stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="12" stroke-linecap="round" fill="none">
+      <path d="M360 280c-24-40-16-72 10-98"/>
+      <path d="M440 280c-24-40-16-72 10-98"/>
+      <path d="M520 280c-24-40-16-72 10-98"/>
+    </g>
+
+    <!-- canela -->
+    <g opacity="0.9">
+      <rect x="320" y="460" width="10" height="30" rx="5" fill="#FDE68A" transform="rotate(20 325 475)"/>
+      <rect x="370" y="430" width="10" height="30" rx="5" fill="#FDE68A" transform="rotate(-12 375 445)"/>
+      <rect x="520" y="450" width="10" height="30" rx="5" fill="#FDE68A" transform="rotate(16 525 465)"/>
+    </g>
+  </g>
+</svg>

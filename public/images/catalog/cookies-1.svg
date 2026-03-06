@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Cookies">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FF4D8D"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="650" cy="620" rx="420" ry="120" fill="#0B1220" fill-opacity="0.22"/>
+
+    <!-- cookie grande -->
+    <g transform="translate(520 260)">
+      <circle cx="0" cy="0" r="190" fill="#FDE68A"/>
+      <circle cx="-40" cy="-60" r="40" fill="#FFFFFF" fill-opacity="0.18"/>
+      <circle cx="40" cy="20" r="18" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-70" cy="30" r="22" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-10" cy="80" r="20" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="90" cy="-40" r="20" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-110" cy="-20" r="16" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="90" cy="70" r="16" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="10" cy="-90" r="14" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-90" cy="-90" r="12" fill="#3B1F16" opacity="0.9"/>
+    </g>
+
+    <!-- cookie menor -->
+    <g transform="translate(320 470)">
+      <circle cx="0" cy="0" r="120" fill="#FEF3C7"/>
+      <circle cx="-26" cy="-36" r="26" fill="#FFFFFF" fill-opacity="0.18"/>
+      <circle cx="30" cy="10" r="14" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-40" cy="20" r="16" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="-6" cy="50" r="14" fill="#3B1F16" opacity="0.9"/>
+      <circle cx="56" cy="-30" r="14" fill="#3B1F16" opacity="0.9"/>
+    </g>
+  </g>
+</svg>

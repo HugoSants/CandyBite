@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Bolos">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(260 180)">
+    <!-- bolo inteiro -->
+    <ellipse cx="340" cy="520" rx="320" ry="90" fill="#0B1220" fill-opacity="0.25"/>
+
+    <path d="M80 480c0-170 120-280 260-280h120c160 0 260 110 260 280v60H80v-60Z" fill="#FDE68A"/>
+    <path d="M80 480c0-170 120-280 260-280h120c160 0 260 110 260 280" fill="#F59E0B" opacity="0.25"/>
+
+    <!-- cobertura -->
+    <path d="M160 260c40-70 110-110 200-110h80c100 0 176 44 220 120-40 20-110 40-240 40-140 0-210-22-260-50Z" fill="#FF4D8D"/>
+    <path d="M160 260c40-70 110-110 200-110h80c100 0 176 44 220 120" fill="#7C3AED" opacity="0.25"/>
+
+    <!-- pingos -->
+    <g fill="#E11D48">
+      <path d="M240 318c18 0 30 12 30 28 0 26-20 44-40 58-12-14-14-26-14-40 0-20 24-46 24-46Z"/>
+      <path d="M380 320c18 0 30 12 30 28 0 24-18 40-36 52-12-12-14-24-14-38 0-18 20-42 20-42Z"/>
+      <path d="M520 318c18 0 32 12 32 28 0 26-20 44-42 58-12-14-14-26-14-40 0-20 24-46 24-46Z"/>
+    </g>
+
+    <!-- detalhes -->
+    <g opacity="0.9">
+      <circle cx="220" cy="250" r="10" fill="#FFFFFF"/>
+      <circle cx="280" cy="230" r="8" fill="#FFFFFF"/>
+      <circle cx="560" cy="240" r="10" fill="#FFFFFF"/>
+      <circle cx="600" cy="270" r="8" fill="#FFFFFF"/>
+    </g>
+
+    <rect x="140" y="540" width="400" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18"/>
+  </g>
+</svg>

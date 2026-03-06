@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Doces Fitness">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(220 170)">
+    <ellipse cx="400" cy="610" rx="420" ry="120" fill="#0B1220" fill-opacity="0.18"/>
+
+    <!-- pote de mousse -->
+    <path d="M220 540h360l-40-330H260l-40 330Z" fill="#FFFFFF" fill-opacity="0.92"/>
+    <path d="M240 540h320l-34-300H274l-34 300Z" fill="#FFFFFF" fill-opacity="0.22"/>
+
+    <!-- mousse chocolate -->
+    <path d="M280 300c0-60 50-110 120-110h60c70 0 120 50 120 110 0 40-18 70-40 86 18 12 30 34 30 60 0 48-36 86-82 86H372c-46 0-82-38-82-86 0-26 12-48 30-60-22-16-40-46-40-86Z" fill="#3B1F16"/>
+
+    <!-- topping -->
+    <g opacity="0.9">
+      <circle cx="360" cy="300" r="10" fill="#FDE68A"/>
+      <circle cx="420" cy="280" r="9" fill="#FDE68A"/>
+      <circle cx="500" cy="310" r="10" fill="#FDE68A"/>
+      <circle cx="460" cy="340" r="8" fill="#FDE68A"/>
+    </g>
+
+    <!-- colher -->
+    <path d="M700 240c0-32 26-58 58-58s58 26 58 58-26 58-58 58-58-26-58-58Z" fill="#E5E7EB"/>
+    <path d="M756 298v260" stroke="#E5E7EB" stroke-width="26" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Cupcakes">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FF4D8D"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(260 140)">
+    <!-- sombra -->
+    <ellipse cx="340" cy="590" rx="320" ry="95" fill="#0B1220" fill-opacity="0.25"/>
+
+    <!-- base do cupcake -->
+    <path d="M160 520h360l-60-260H220l-60 260Z" fill="#FDE68A"/>
+    <path d="M190 520h300l-50-230H240l-50 230Z" fill="#F59E0B" opacity="0.35"/>
+
+    <!-- listras da forminha -->
+    <g stroke="#F97316" stroke-opacity="0.55" stroke-width="10">
+      <path d="M210 520l28-260"/>
+      <path d="M270 520l18-260"/>
+      <path d="M330 520l8-260"/>
+      <path d="M390 520l-4-260"/>
+      <path d="M450 520l-16-260"/>
+    </g>
+
+    <!-- chantilly -->
+    <path d="M220 280c20-80 80-130 160-130 64 0 124 34 150 96 54 10 92 56 92 112 0 70-56 126-126 126H270c-74 0-134-60-134-134 0-34 12-66 34-90 12 12 30 20 50 20Z" fill="#FFFFFF" fill-opacity="0.95"/>
+
+    <!-- cereja -->
+    <circle cx="410" cy="190" r="28" fill="#E11D48"/>
+    <path d="M420 176c20-30 46-48 84-58" fill="none" stroke="#14532D" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- brilho -->
+    <circle cx="340" cy="240" r="18" fill="#FFFFFF" fill-opacity="0.35"/>
+    <circle cx="300" cy="300" r="10" fill="#FFFFFF" fill-opacity="0.30"/>
+  </g>
+</svg>

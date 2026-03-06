@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Brigadeiros">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FF4D8D"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <!-- forminhas -->
+  <g filter="url(#shadow)">
+    <g transform="translate(260 420)">
+      <path d="M0 120c50-40 70-60 100-120 30 60 50 80 100 120-45 20-75 30-100 30s-55-10-100-30Z" fill="#FFFFFF" fill-opacity="0.22"/>
+      <circle cx="100" cy="20" r="78" fill="#3B1F16"/>
+      <circle cx="78" cy="-8" r="20" fill="#FFFFFF" fill-opacity="0.18"/>
+      <g fill="#6B3A2A" opacity="0.8">
+        <circle cx="138" cy="10" r="7"/>
+        <circle cx="118" cy="46" r="8"/>
+        <circle cx="80" cy="52" r="7"/>
+        <circle cx="60" cy="18" r="7"/>
+      </g>
+    </g>
+
+    <g transform="translate(520 340)">
+      <path d="M0 140c55-45 78-70 112-140 34 70 57 95 112 140-50 22-83 34-112 34s-62-12-112-34Z" fill="#FFFFFF" fill-opacity="0.22"/>
+      <circle cx="112" cy="28" r="86" fill="#4A2419"/>
+      <circle cx="88" cy="0" r="24" fill="#FFFFFF" fill-opacity="0.16"/>
+      <g fill="#7A3F2C" opacity="0.8">
+        <circle cx="156" cy="18" r="7"/>
+        <circle cx="132" cy="60" r="9"/>
+        <circle cx="96" cy="72" r="8"/>
+        <circle cx="72" cy="30" r="8"/>
+      </g>
+    </g>
+
+    <g transform="translate(820 440)">
+      <path d="M0 110c46-36 64-54 92-110 28 56 46 74 92 110-42 18-64 26-92 26s-50-8-92-26Z" fill="#FFFFFF" fill-opacity="0.22"/>
+      <circle cx="92" cy="18" r="72" fill="#351B14"/>
+      <circle cx="72" cy="-6" r="18" fill="#FFFFFF" fill-opacity="0.16"/>
+      <g fill="#623425" opacity="0.8">
+        <circle cx="122" cy="10" r="6"/>
+        <circle cx="108" cy="40" r="8"/>
+        <circle cx="78" cy="46" r="7"/>
+        <circle cx="62" cy="18" r="7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- brilho -->
+  <g opacity="0.18">
+    <circle cx="240" cy="190" r="120" fill="#FFFFFF"/>
+    <circle cx="980" cy="170" r="160" fill="#FFFFFF"/>
+  </g>
+</svg>

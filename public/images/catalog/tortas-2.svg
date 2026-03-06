@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Tortas">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#FF4D8D"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(200 150)">
+    <ellipse cx="400" cy="590" rx="360" ry="105" fill="#0B1220" fill-opacity="0.22"/>
+
+    <!-- torta chocolate -->
+    <path d="M120 520c0-160 120-280 280-280h0c160 0 280 120 280 280H120Z" fill="#3B1F16"/>
+    <path d="M160 520c0-140 104-244 240-244h0c136 0 240 104 240 244H160Z" fill="#6B3A2A" opacity="0.55"/>
+
+    <!-- ganache -->
+    <path d="M190 520c0-120 88-208 210-208h0c122 0 210 88 210 208H190Z" fill="#2B140F"/>
+
+    <!-- raspas -->
+    <g opacity="0.9" fill="#8B5CF6">
+      <rect x="270" y="360" width="14" height="46" rx="7" transform="rotate(18 277 383)"/>
+      <rect x="330" y="330" width="14" height="50" rx="7" transform="rotate(-12 337 355)"/>
+      <rect x="410" y="340" width="14" height="52" rx="7" transform="rotate(14 417 366)"/>
+      <rect x="490" y="320" width="14" height="52" rx="7" transform="rotate(-10 497 346)"/>
+      <rect x="540" y="370" width="14" height="46" rx="7" transform="rotate(16 547 393)"/>
+    </g>
+
+    <!-- morangos -->
+    <g opacity="0.95">
+      <path d="M325 450c0-30 18-50 40-50s40 20 40 50c0 34-26 62-40 62s-40-28-40-62Z" fill="#E11D48"/>
+      <path d="M365 392c-12-18-22-26-34-30" fill="none" stroke="#14532D" stroke-width="10" stroke-linecap="round"/>
+
+      <path d="M505 430c0-32 20-52 42-52s42 20 42 52c0 36-28 66-42 66s-42-30-42-66Z" fill="#E11D48"/>
+      <path d="M547 372c-12-18-22-26-36-30" fill="none" stroke="#14532D" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

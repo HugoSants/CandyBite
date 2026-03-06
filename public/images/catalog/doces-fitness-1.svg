@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Doces Fitness">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(200 180)">
+    <ellipse cx="420" cy="590" rx="420" ry="120" fill="#0B1220" fill-opacity="0.18"/>
+
+    <!-- barra proteica -->
+    <rect x="180" y="360" width="520" height="180" rx="48" fill="#3B1F16"/>
+    <rect x="210" y="390" width="460" height="120" rx="38" fill="#6B3A2A"/>
+
+    <!-- "mordida" -->
+    <g>
+      <circle cx="660" cy="395" r="36" fill="#0B1220" fill-opacity="0.10"/>
+      <circle cx="680" cy="430" r="44" fill="#0B1220" fill-opacity="0.10"/>
+      <circle cx="650" cy="455" r="34" fill="#0B1220" fill-opacity="0.10"/>
+      <circle cx="690" cy="420" r="42" fill="#22C55E" fill-opacity="0.18"/>
+    </g>
+
+    <!-- nuts/chips -->
+    <g opacity="0.9">
+      <circle cx="270" cy="450" r="10" fill="#FDE68A"/>
+      <circle cx="320" cy="420" r="8" fill="#FDE68A"/>
+      <circle cx="360" cy="470" r="9" fill="#FDE68A"/>
+      <circle cx="420" cy="430" r="8" fill="#FDE68A"/>
+      <circle cx="520" cy="460" r="9" fill="#FDE68A"/>
+      <circle cx="580" cy="420" r="8" fill="#FDE68A"/>
+    </g>
+
+    <!-- folhinha (fit) -->
+    <path d="M820 380c-80 10-150 70-160 150 90-20 150-70 160-150Z" fill="#16A34A" opacity="0.95"/>
+    <path d="M740 520c30-50 70-86 128-110" fill="none" stroke="#14532D" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

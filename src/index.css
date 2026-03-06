@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #ff4d8d;
+  --color-secondary: #7c3aed;
+  --color-background: #fff7fb;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+
+  --radius-card: 1rem;
+  --shadow-soft: 0 18px 48px rgba(17, 24, 39, 0.12);
+  --shadow-soft-sm: 0 10px 30px rgba(17, 24, 39, 0.08);
+
+  --font-sans:
+    "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: #0b1020;
+  --color-surface: #121a2f;
+  --color-text: #e5e7eb;
+  --color-muted: #9ca3af;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: none;
+  }
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply focus-visible:ring-4 focus-visible:ring-secondary/25 focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+
+  .surface {
+    background: var(--color-surface);
+  }
+}
+

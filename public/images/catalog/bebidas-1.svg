@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Bebidas">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#FF4D8D"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)" transform="translate(240 130)">
+    <ellipse cx="380" cy="640" rx="420" ry="120" fill="#0B1220" fill-opacity="0.20"/>
+
+    <!-- copo -->
+    <path d="M220 640h320l-40-460H260l-40 460Z" fill="#FFFFFF" fill-opacity="0.9"/>
+    <path d="M250 640h260l-32-430H282l-32 430Z" fill="#FFFFFF" fill-opacity="0.18"/>
+
+    <!-- bebida -->
+    <path d="M290 250h180c40 0 70 32 70 72v150c0 44-36 80-80 80H320c-44 0-80-36-80-80V322c0-40 30-72 70-72Z" fill="#3B1F16"/>
+
+    <!-- espuma -->
+    <path d="M300 240c20-36 54-58 92-58h90c40 0 76 22 96 58-24 16-62 26-120 26-56 0-96-10-158-26Z" fill="#FFFFFF" fill-opacity="0.92"/>
+
+    <!-- canudo -->
+    <path d="M560 200l140-80" stroke="#FF4D8D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M520 220l150-86" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- gelo -->
+    <g opacity="0.85">
+      <rect x="310" y="360" width="54" height="54" rx="14" fill="#60A5FA" fill-opacity="0.55"/>
+      <rect x="380" y="420" width="52" height="52" rx="14" fill="#60A5FA" fill-opacity="0.50"/>
+      <rect x="440" y="360" width="58" height="58" rx="16" fill="#60A5FA" fill-opacity="0.45"/>
+    </g>
+  </g>
+</svg>

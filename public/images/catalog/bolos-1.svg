@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Bolos">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" rx="56" fill="url(#bg)"/>
+
+  <!-- prato -->
+  <g opacity="0.9">
+    <ellipse cx="640" cy="610" rx="420" ry="120" fill="#0B1220" fill-opacity="0.35"/>
+    <ellipse cx="640" cy="590" rx="400" ry="110" fill="#FFFFFF" fill-opacity="0.16"/>
+  </g>
+
+  <!-- fatia de bolo -->
+  <g filter="url(#shadow)" transform="translate(360 210)">
+    <path d="M140 380c0-180 40-270 120-360h340c-70 90-110 180-110 360H140Z" fill="#FDE68A"/>
+    <path d="M160 330c0-120 30-180 80-250h310c-48 70-75 130-80 250H160Z" fill="#FCD34D"/>
+    <path d="M140 380h440c-26 42-68 72-130 72H270c-62 0-104-30-130-72Z" fill="#F59E0B"/>
+
+    <!-- cobertura -->
+    <path d="M260 60h360c-70 80-110 160-120 260H200c10-95 30-175 60-260Z" fill="#3B1F16"/>
+    <path d="M240 120h420c-78 78-128 156-140 240H210c8-82 18-160 30-240Z" fill="#4A2419" opacity="0.9"/>
+
+    <!-- calda pingando -->
+    <g fill="#2B140F">
+      <path d="M330 320c16 0 26 12 26 26 0 18-10 30-22 38-8-10-10-18-10-28 0-18 6-36 6-36Z"/>
+      <path d="M450 320c18 0 30 10 30 26 0 22-14 36-30 46-10-12-12-22-12-34 0-20 12-38 12-38Z"/>
+      <path d="M560 320c16 0 28 10 28 24 0 20-12 32-26 42-10-10-12-20-12-32 0-18 10-34 10-34Z"/>
+    </g>
+
+    <!-- confeitos -->
+    <g opacity="0.85">
+      <circle cx="520" cy="100" r="10" fill="#FF4D8D"/>
+      <circle cx="570" cy="150" r="9" fill="#34D399"/>
+      <circle cx="490" cy="190" r="8" fill="#60A5FA"/>
+      <circle cx="610" cy="210" r="9" fill="#F97316"/>
+      <circle cx="540" cy="240" r="8" fill="#FFFFFF" fill-opacity="0.9"/>
+    </g>
+  </g>
+</svg>
